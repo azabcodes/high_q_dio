@@ -1,5 +1,5 @@
 name: high_q_dio
-description: "A new Flutter package project."
+description: "A production-ready Dio client wrapper for Flutter featuring TanStack-style Query caching, secure concurrent token refresh, automatic retries, and resumable chunked uploader."
 version: 0.0.1
 homepage: "https://github.com/azabcodes/high_q_dio"
 
